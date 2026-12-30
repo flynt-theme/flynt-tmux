@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [tmux](https://github.com/tmux/tmux).
 
+![Flynt dark and light](assets/screenshot.png)
+
 ## Install
 
 ### With TPM (recommended)
